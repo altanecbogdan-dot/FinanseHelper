@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F3F4F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Мои Расходы"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1F2937"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"
+            android:layout_marginTop="8dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="#FFFFFF">
+
+                <TextView android:id="@+id/tvBalance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Доступно: 0 ₽" android:textColor="#10B981" android:textSize="22sp" android:textStyle="bold" android:layout_marginBottom="12dp"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E5E7EB" android:layout_marginBottom="12dp"/>
+                <TextView android:id="@+id/tvTotalSpent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Всего потрачено: 0 ₽" android:textSize="18sp" android:textColor="#EF4444"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Кнопки категорий (те же самые) -->
+        <Button android:id="@+id/btnFood" android:layout_width="match_parent" android:layout_height="60dp" android:text="Еда: 0 ₽" app:icon="@drawable/ic_food" app:iconPadding="16dp" android:gravity="start|center_vertical" android:paddingStart="24dp" app:cornerRadius="12dp" android:layout_marginBottom="8dp" android:backgroundTint="#3B82F6"/>
+        <Button android:id="@+id/btnWater" android:layout_width="match_parent" android:layout_height="60dp" android:text="Вода: 0 ₽" app:icon="@drawable/ic_water" app:iconPadding="16dp" android:gravity="start|center_vertical" android:paddingStart="24dp" app:cornerRadius="12dp" android:layout_marginBottom="8dp" android:backgroundTint="#0EA5E9"/>
+        <Button android:id="@+id/btnClothes" android:layout_width="match_parent" android:layout_height="60dp" android:text="Одежда: 0 ₽" app:icon="@drawable/ic_clothes" app:iconPadding="16dp" android:gravity="start|center_vertical" android:paddingStart="24dp" app:cornerRadius="12dp" android:layout_marginBottom="8dp" android:backgroundTint="#8B5CF6"/>
+        <Button android:id="@+id/btnTransport" android:layout_width="match_parent" android:layout_height="60dp" android:text="Транспорт: 0 ₽" app:icon="@drawable/ic_transport" app:iconPadding="16dp" android:gravity="start|center_vertical" android:paddingStart="24dp" app:cornerRadius="12dp" android:layout_marginBottom="8dp" android:backgroundTint="#F59E0B"/>
+        <Button android:id="@+id/btnMobile" android:layout_width="match_parent" android:layout_height="60dp" android:text="Сотовая связь: 0 ₽" app:icon="@drawable/ic_mobile" app:iconPadding="16dp" android:gravity="start|center_vertical" android:paddingStart="24dp" app:cornerRadius="12dp" android:layout_marginBottom="8dp" android:backgroundTint="#64748B"/>
+
+    </LinearLayout>
+</ScrollView>
